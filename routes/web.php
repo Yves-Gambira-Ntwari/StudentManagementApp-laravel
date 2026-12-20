@@ -4,7 +4,10 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\StudentController;
 
 Route::get('/', function () {
-    return view('welcome');
+
+    $totalStudents = \App\Models\Student::count();
+
+    return view('welcome', compact('totalStudents'));
 });
 
 // CREATE: Display registration form
