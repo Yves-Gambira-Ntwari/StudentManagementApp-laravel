@@ -1,0 +1,327 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.success {
+    color: #166534;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.errors {
+    color: #991b1b;
+    background: #fee2e2;
+    padding: 12px 12px 12px 30px;
+    border-radius: 6px;
+}
+
+/* Registered Students Page */
+
+.students-container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.students-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.students-header h2 {
+    color: #1e3a8a;
+    margin: 0;
+}
+
+/* Register Button */
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Table */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.students-table thead {
+    background: #2563eb;
+    color: white;
+}
+
+.students-table th,
+.students-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.students-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.students-table tbody tr:hover {
+    background: #eff6ff;
+}
+
+.empty-message {
+    text-align: center !important;
+    color: #64748b;
+    padding: 30px !important;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .students-container {
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .students-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .add-btn {
+        text-align: center;
+    }
+}
+
+/* Smaller font sizes */
+
+body {
+    font-size: 13px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+label {
+    font-size: 12px;
+}
+
+input, select {
+    font-size: 12px;
+    padding: 10px;
+}
+
+button {
+    font-size: 13px;
+    padding: 11px;
+}
+
+/* Registered Students Page */
+
+.students-header h2 {
+    font-size: 20px;
+}
+
+.add-btn {
+    font-size: 12px;
+    padding: 10px 15px;
+}
+
+.students-table th {
+    font-size: 12px;
+    padding: 10px;
+}
+
+.students-table td {
+    font-size: 12px;
+    padding: 10px;
+}
+
+.empty-message {
+    font-size: 12px;
+}
+
+/* Registration Form Improvements */
+
+.container {
+    max-width: 420px;
+    padding: 28px;
+}
+
+.container h2 {
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.container label {
+    font-size: 12px;
+}
+
+.container input,
+.container select {
+    font-size: 12px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.container button {
+    font-size: 13px;
+    padding: 11px;
+}
+
+/* View Registered Students Button */
+
+.view-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 11px;
+    background: #e2e8f0;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.view-btn:hover {
+    background: #cbd5e1;
+}
+
+.container input:focus-visible,
+.container select:focus-visible,
+.container button:focus-visible,
+.view-btn:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+/* Edit Student Button */
+
+.edit-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #f59e0b;
+    color: #111827;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.edit-btn:hover {
+    background: #d97706;
+    color: white;
+}
+
+/* Edit and Delete Buttons */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    width: auto;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
